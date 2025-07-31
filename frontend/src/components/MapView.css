@@ -1,0 +1,102 @@
+.map-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 12px 24px 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.map-header input[type="text"],
+.map-header input[type="number"] {
+  padding: 7px 8px;
+  font-size: 15px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  outline: none;
+  width: 140px;
+  min-width: 100px;
+}
+
+.map-header label {
+  font-size: 14px;
+  color: #333;
+  margin-right: 4px;
+}
+
+.map-header button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.map-header button:hover {
+  background: #125ea2;
+}
+
+.map-header .reset-btn {
+  background: #eee;
+  color: #333;
+  border: 1px solid #bbb;
+}
+
+.map-header .reset-btn:hover {
+  background: #ccc;
+}
+
+.map-wrapper {
+  position: relative;
+  flex: 1;
+  height: 100%;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+  background-color: #e1e1e1;
+}
+
+.loading-message {
+  text-align: center;
+  padding-top: 30px;
+  font-size: 18px;
+  color: #1976d2;
+}
+
+.no-results-message {
+  text-align: center;
+  padding-top: 30px;
+  font-size: 16px;
+  color: #b71c1c;
+}
+
+.zoom-controls {
+  position: absolute;
+  top: 70px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+}
+
+.zoom-controls button {
+  background-color: white;
+  border: 1px solid black;
+  font-size: 24px;
+  margin: 2px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+} 
