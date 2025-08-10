@@ -10,7 +10,7 @@ const MapView: React.FC = () => {
   useEffect(() => {
     if (!mapContainerRef.current || mapRef.current) return;
 
-    // ✅ Initialize the map
+    // Initialize the map
     mapRef.current = new maplibregl.Map({
       container: mapContainerRef.current,
       style: 'https://demotiles.maplibre.org/style.json',
@@ -18,7 +18,7 @@ const MapView: React.FC = () => {
       zoom: 2,
     });
 
-    // ✅ Center on user location and add marker (no popup)
+    // Center on user location 
     if ('geolocation' in navigator) {
       navigator.geolocation.getCurrentPosition((pos) => {
         const { latitude, longitude } = pos.coords;
@@ -26,7 +26,7 @@ const MapView: React.FC = () => {
         if (mapRef.current) {
           mapRef.current.flyTo({ center: [longitude, latitude], zoom: 8 });
 
-          // 🟢 Marker only (no popup)
+          // current location indication
           new maplibregl.Marker()
             .setLngLat([longitude, latitude])
             .addTo(mapRef.current);
@@ -51,17 +51,17 @@ const MapView: React.FC = () => {
 
   return (
     <div className="map-wrapper">
-      {/* Search Bar (UI Only) */}
+      
       <div className="map-search">
         <input type="text" placeholder="Search location..." />
       </div>
 
-      {/* Map container */}
+     
       <div ref={mapContainerRef} className="map-container">
         <p style={{ textAlign: 'center', paddingTop: '20px' }}>Loading map...</p>
       </div>
 
-      {/* Zoom Buttons */}
+     
       <div className="zoom-controls">
         <button onClick={zoomIn}>＋</button>
         <button onClick={zoomOut}>−</button>
