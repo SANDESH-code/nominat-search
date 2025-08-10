@@ -1,5 +1,62 @@
-# Large files
+# Large files and ATM data
 frontend/src/assets/atms.geojson
+backend/atms/data/
+backend/atms/datasets/
+backend/atms/raw_data/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.geojson
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.xml
+*.gml
+*.kml
+*.kmz
+*.zip
+*.tar.gz
+*.rar
+*.7z
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.aac
+*.wma
+# Large image files
+*.tiff
+*.tif
+*.bmp
+*.psd
+*.ai
+*.eps
+*.raw
+# Log files
+*.log
+*.out
+*.err
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
 
 # Python
 __pycache__/
@@ -61,3 +118,16 @@ Thumbs.db
 
 # misc
 .DS_Store
+
+# Additional data directories
+data/
+datasets/
+raw_data/
+processed_data/
+temp_data/
+cache/
+downloads/
+uploads/
+media/
+staticfiles/
+static/
